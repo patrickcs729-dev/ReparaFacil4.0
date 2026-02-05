@@ -1,0 +1,13 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/(css|js|img|fonts|logo.png|manifest.json|sw.js)/(.*)",
+      "destination": "/$1/$2"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

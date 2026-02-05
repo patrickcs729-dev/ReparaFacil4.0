@@ -1,0 +1,5 @@
+{
+  "name": "Repara Fácil - Gestão Técnica",
+  "description": "Aplicativo PWA para gestão de assistência técnica com LocalStorage e IA.",
+  "requestFramePermissions": []
+}
